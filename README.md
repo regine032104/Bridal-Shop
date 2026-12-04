@@ -4,6 +4,8 @@
 
 Promise is a bridal shop website: wedding gowns, veils, accessories and bridal robes, with private fitting appointments. It is a React single-page site (`frontend/`) backed by a Laravel JSON API (`backend/`) and MySQL.
 
+[Live storefront on Vercel](https://promise-bridal-one.vercel.app/) · [Frontend source](frontend/)
+
 | Part | Stack |
 | --- | --- |
 | Frontend | React 19, React Router 7, Vite 7, Tailwind CSS 4, axios, react-hot-toast |
@@ -242,7 +244,7 @@ Import the repository again:
 - Project name `promise-bridal`, root directory `frontend`, framework preset **Vite**.
 - Environment variable `VITE_API_URL=https://promise-api.vercel.app`.
 
-If the site's address isn't `https://promise-bridal.vercel.app`, put the real one in the API's `FRONTEND_URL` and `CORS_ALLOWED_ORIGINS`, and redeploy the API. Preview deployments of the site are allowed by `CORS_ALLOWED_ORIGIN_PATTERN`.
+If the storefront domain changes, update the API's `FRONTEND_URL` and `CORS_ALLOWED_ORIGINS`, then redeploy the API. Preview deployments of the site are allowed by `CORS_ALLOWED_ORIGIN_PATTERN`.
 
 Vercel deploys the repository's production branch (`main`) when a project is imported, so merge the redesign into `main` first. New Vercel projects protect preview deployments with Vercel Authentication; the production addresses stay public.
 
